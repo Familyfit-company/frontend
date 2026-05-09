@@ -1,0 +1,25 @@
+.banner {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #2a1f10, #1a222c);
+  border: 1px solid #3a2a16;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.title {
+  font-size: 12px;
+  color: #b7c5d8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.value {
+  font-size: 20px;
+  font-weight: 700;
+}

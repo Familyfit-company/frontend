@@ -1,0 +1,6 @@
+.loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #b7c5d8;
+}
